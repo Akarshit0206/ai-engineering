@@ -1,4 +1,4 @@
-from ..configs import job_desc
+from ..configs.job_desc import job_desc
 
 user_prompt = f"""
 Analyze the following job description:
